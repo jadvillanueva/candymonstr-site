@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Twiggy Hop — Candy Monstr</title>
+  <style>
+    :root {
+      --bg: #eef7ff;
+      --card: #ffffff;
+      --ink: #2a150a;
+      --muted: #624a3b;
+      --accent: #34c749;
+      --gold: #f0b849;
+      --border: #d9cbb8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #cfe8ff 0%, var(--bg) 55%, #eef4e6 100%);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 600px;
+      width: 100%;
+      background: var(--card);
+      border: 3px solid var(--ink);
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 28px rgba(42, 21, 10, 0.14);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2.2rem;
+      letter-spacing: 0.5px;
+    }
+    .brand {
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.6;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 24px;
+      border-radius: 14px;
+      border: 3px solid var(--ink);
+      margin: 6px;
+    }
+    .btn-secondary {
+      background: var(--gold);
+      color: var(--ink);
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Twiggy Hop</h1>
+    <div class="brand">by Candy Monstr</div>
+    <p>
+      Hop up an endless woodland staircase, collect glowing acorns, and unlock
+      adorable squirrel skins and seasonal forest themes.
+    </p>
+    <div>
+      <a class="btn" href="privacy-policy.html">Privacy Policy</a>
+      <a class="btn btn-secondary" href="mailto:candymonstr@gmail.com">Support</a>
+    </div>
+    <footer>&copy; 2026 Candy Monstr &middot; <code>com.candymonstr.twiggyhop</code></footer>
+  </main>
+</body>
+</html>
